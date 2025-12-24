@@ -1,1 +1,2 @@
 # ZooWorld
+The project is built around the VContainer DI library. It also uses UniTask, R3 (UniRX), MessagePipe, and UPools. For a more convenient editor workflow, TriInspector and SimpleFolderIcon are used as well. I considered using some animations with LitMotion (a DoTween alternative), but it felt unnecessary. The architecture may be a bit over-engineered, but I wanted to showcase as much of the stack as possible while solving the task.

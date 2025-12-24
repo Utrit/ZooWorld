@@ -10,11 +10,11 @@ namespace Scope
         
         protected override void Configure(IContainerBuilder builder)
         {
-            foreach (var installer in MonoInstallers)
+            foreach (var installer in SOInstallers)
             {
                 installer.Install(builder);
             }
-            foreach (var installer in SOInstallers)
+            foreach (var installer in MonoInstallers)
             {
                 installer.Install(builder);
             }

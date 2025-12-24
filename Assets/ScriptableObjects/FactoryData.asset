@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 438457384ab44b6a8e4f84b72f97e027, type: 3}
+  m_Name: FactoryData
+  m_EditorClassIdentifier: 
+  EntityDatas:
+  - EnityModel: Core.Model.SnakeEntityModel
+    EntityPrefab: {fileID: 3817334925578734525, guid: 3780a1e6641ebee4495f89de48860c90, type: 3}
+    EntityId: Snake
+    EntityConfig: {fileID: 11400000, guid: e2dc2cc37a4bfa14eb0bf4f0108a9bdb, type: 2}
+  - EnityModel: Core.Model.FrogEntityModel
+    EntityPrefab: {fileID: 3274185511681463474, guid: 2588c84448d3dac40b8730ff1f6952c6, type: 3}
+    EntityId: Frog
+    EntityConfig: {fileID: 11400000, guid: c57c627ab0837584e8444e05ec3f942a, type: 2}

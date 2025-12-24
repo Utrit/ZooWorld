@@ -1,3 +1,0 @@
-﻿public class PhysicEntity : Entity
-{
-}
